@@ -7,22 +7,6 @@ This is living documentation. If you try to use these scripts please do not hard
 _n.b. I only upload things that are both processed and that I think turned out alright. I have a large backlog, and after all most of the work is actually processing images vs taking them_
 
 # Rig 1
-Spec'd for Deep Space Objects (DSO)
-
-**Location**: Starfront Remote Observatory (SFRO)
-
-### Specifications
-**FOV: 1.82° × 1.03° Pixel scale 1.71″/px**
-* Redcat 71 348mm @ f/4.9
-* iOptron GEM28 Mount
-* QHY Minicam8 camera w/ Deep Sky filter set (LRGB+SHO)
-* iOptron iguider
-* ZWO EAF
-* SVBony SV241 Pro controller
-* ASI662MC AllSky camera
-* Mini PC w/ NINA
-
-# Rig 2
 Spec'd for DSO + light planetary usage
 
 **Location** Death Valley Observatories (DVO)
@@ -40,11 +24,27 @@ Spec'd for DSO + light planetary usage
 * QHY Minicam8 camera w/ Deep Sky filter set (LRGB+SHOA) (yes, has the Ariii filter)
 * OAG w/  ZWO ASI174MM guide camera
 
-
 ### Planetary Imaging Train
 * ASI662MC OSC camera
 * 2" mounted filter drawer
 * 2x barlow
+
+# Rig 2
+Spec'd for Deep Space Objects (DSO)
+
+**Location**: Starfront Remote Observatory (SFRO)
+
+### Specifications
+**FOV: 1.82° × 1.03° Pixel scale 1.71″/px**
+* Redcat 71 348mm @ f/4.9
+* iOptron GEM28 Mount
+* QHY Minicam8 camera w/ Deep Sky filter set (LRGB+SHO)
+* iOptron iguider
+* ZWO EAF
+* SVBony SV241 Pro controller
+* ASI662MC AllSky camera
+* Mini PC w/ NINA
+
 
 # Rig 3
 _Work in Progress_

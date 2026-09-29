@@ -6,6 +6,14 @@ This is living documentation. If you try to use these scripts please do not hard
 ### [My Astrobin](https://app.astrobin.com/u/hon1nbo)
 _n.b. I only upload things that are both processed and that I think turned out alright. I have a large backlog, and after all most of the work is actually processing images vs taking them_
 
+### Sequence Dependencies
+My sequences have a handful of common dependencies that need to be configured to be useful at all. These include:
+* Sequencer+
+* Ground Station
+* Target Scheduler
+* Livestack (for most rigs)
+* PixInsight Tools (for rigs that Livestack using PI and script preprocessing)
+
 # Rig 1
 Spec'd for DSO + light planetary usage
 

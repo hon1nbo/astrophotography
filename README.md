@@ -44,6 +44,7 @@ My sequences have a handful of common dependencies that need to be configured to
 Spec'd for DSO + light planetary usage
 
 **Location** Home
+
 **Prior Location** Death Valley Observatories (DVO)
 
 ### Specifications
